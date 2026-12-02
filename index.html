@@ -367,7 +367,8 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                 PROFUMERIA CAPRICCI.
             </h1>
 
-            <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C8A96E] to-transparent mb-2"></div>
+            <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C8A96E] to-transparent mb-3"></div>
+            <p class="text-[10px] sm:text-[11px] uppercase tracking-[0.3em] text-white/85">Via Roma 22 · Ramacca (CT)</p>
 
             <!-- Due Pulsanti Minimali Stile LV -->
             <div class="flex flex-col sm:flex-row items-center gap-3.5 sm:gap-5 w-full sm:w-auto mb-8 mt-4">
@@ -388,7 +389,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
 
             <!-- Indicatore Animato "Concediti un Capriccio" -->
             <a href="#universi-scrollytelling" class="inline-flex flex-col items-center gap-2 text-[9px] uppercase tracking-[0.32em] text-white/80 hover:text-white transition">
-                <span>Concediti un Capriccio</span>
+                <span>Scorri</span>
                 <span class="w-[1px] h-8 bg-white/25 overflow-hidden relative block">codice
                     <span class="block w-full h-full bg-fuchsia-300 animate-scroll-line"></span>
                 </span>
@@ -720,6 +721,54 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
     </section>
 
     <!-- ===================================================================== -->
+    <!-- 4B. LA SELEZIONE DEL GIORNO IN NEGOZIO — RAMACCA (CT)                 -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 bg-white border-b border-lv-hairline">
+        <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="scroll-reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 pb-6 border-b border-lv-hairline">
+                <div>
+                    <h2 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900">
+                        Dalla Collezione Anekke
+                    </h2>
+                </div>
+                <p class="text-xs text-zinc-500 font-light max-w-md leading-relaxed">
+                    Una selezione della collezione 2026-2027.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <div onclick="openProductQuickView(104)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
+                    <img data-cx="3" src="" alt="Zaino Time to Bloom con Manico" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700">
+                    <div class="space-y-1.5 p-5 sm:p-6">
+                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
+                        <h3 class="font-maison text-2xl text-zinc-900">Zaino Time to Bloom con Manico</h3>
+                        <p class="text-[11px] text-zinc-500 font-light">Illustrazione Time to Bloom e ciondoli dorati.</p>
+                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
+                    </div>
+                </div>
+                <div onclick="openProductQuickView(119)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
+                    <img data-cx="18" src="" alt="Borsa Bordeaux con Fascia Floreale" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700">
+                    <div class="space-y-1.5 p-5 sm:p-6">
+                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
+                        <h3 class="font-maison text-2xl text-zinc-900">Borsa Bordeaux con Fascia Floreale</h3>
+                        <p class="text-[11px] text-zinc-500 font-light">Con manico, tracolla e fascia fantasia.</p>
+                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
+                    </div>
+                </div>
+                <div onclick="openProductQuickView(115)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
+                    <img data-cx="14" src="" alt="Trench Terracotta con Cintura" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700">
+                    <div class="space-y-1.5 p-5 sm:p-6">
+                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
+                        <h3 class="font-maison text-2xl text-zinc-900">Trench Terracotta con Cintura</h3>
+                        <p class="text-[11px] text-zinc-500 font-light">Doppiopetto color terracotta con profili a contrasto.</p>
+                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
     <!-- 4. CAMPAGNA EDITORIALE SPLIT-SCREEN STICKY & PROMO 2x1 / -70%         -->
     <!-- ===================================================================== -->
     <section class="bg-lv-stone border-y border-lv-hairline">
@@ -786,12 +835,10 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                         </div>
 
                         <h3 class="font-maison text-3xl sm:text-4xl font-normal text-zinc-900 leading-[1.12]">
-                            Acquista Online, Consegna in Zona o Ritira in Negozio
+                            Come Acquistare
                         </h3>
 
-                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-wide">
-                            Dividi comodamente il tuo acquisto in <strong>3 rate senza interessi con Klarna o Scalapay</strong>, richiedi la <strong>consegna rapida in zona</strong>, oppure scegli il ritiro in negozio per provare i tuoi capi di persona.
-                        </p>
+                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-wide">Scegli come preferisci: paga a rate senza interessi, fatti consegnare in giornata oppure passa a ritirare e provare in negozio, gratis.</p>
 
                         <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-4 pb-4 border-y border-lv-hairline text-left">
                             <div class="p-3 bg-white border border-lv-hairline">
@@ -804,67 +851,22 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                             </div>
                             <div class="p-3 bg-white border border-lv-hairline">
                                 <span class="block font-maison text-xl sm:text-2xl text-lv-plum font-semibold">In negozio</span>
-                                <span class="text-[11px] text-zinc-500 font-light">Ritiro &amp; Prova</span>
+                                <span class="text-[11px] text-zinc-500 font-light">Ritiro gratuito</span>
                             </div>
                         </div>
 
                         <div class="pt-1">
                             <a href="#negozio-ramacca" class="lv-underline text-xs uppercase tracking-[0.2em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
-                                Prenota un Appuntamento in Negozio
+                                Vieni in Negozio
+                            </a>
+                            <a href="https://wa.me/393208604264" target="_blank" rel="noopener" class="lv-underline ml-6 text-xs uppercase tracking-[0.2em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
+                                Scrivici su WhatsApp
                             </a>
                         </div>
                     </div>
 
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================================================================== -->
-    <!-- 4B. LA SELEZIONE DEL GIORNO IN NEGOZIO — RAMACCA (CT)                 -->
-    <!-- ===================================================================== -->
-    <section class="py-16 sm:py-24 bg-white border-b border-lv-hairline">
-        <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-            <div class="scroll-reveal flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12 pb-6 border-b border-lv-hairline">
-                <div>
-                    <h2 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900">
-                        Dalla Collezione Anekke
-                    </h2>
-                </div>
-                <p class="text-xs text-zinc-500 font-light max-w-md leading-relaxed">
-                    Una selezione della collezione 2026-2027.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-                <div onclick="openProductQuickView(104)" class="scroll-reveal group cursor-pointer bg-lv-stone p-5 sm:p-6 border border-lv-hairline hover:border-lv-champagne transition flex gap-5 items-center">
-                    <img data-cx="3" src="" alt="Zaino Time to Bloom con Manico" class="w-20 h-28 object-cover shrink-0 bg-white">
-                    <div class="space-y-1.5">
-                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
-                        <h3 class="font-maison text-xl text-zinc-900">Zaino Time to Bloom con Manico</h3>
-                        <p class="text-[11px] text-zinc-500 font-light">Illustrazione Time to Bloom e ciondoli dorati.</p>
-                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
-                    </div>
-                </div>
-                <div onclick="openProductQuickView(119)" class="scroll-reveal group cursor-pointer bg-lv-stone p-5 sm:p-6 border border-lv-hairline hover:border-lv-champagne transition flex gap-5 items-center">
-                    <img data-cx="18" src="" alt="Borsa Bordeaux con Fascia Floreale" class="w-20 h-28 object-cover shrink-0 bg-white">
-                    <div class="space-y-1.5">
-                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
-                        <h3 class="font-maison text-xl text-zinc-900">Borsa Bordeaux con Fascia Floreale</h3>
-                        <p class="text-[11px] text-zinc-500 font-light">Con manico, tracolla e fascia fantasia.</p>
-                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
-                    </div>
-                </div>
-                <div onclick="openProductQuickView(115)" class="scroll-reveal group cursor-pointer bg-lv-stone p-5 sm:p-6 border border-lv-hairline hover:border-lv-champagne transition flex gap-5 items-center">
-                    <img data-cx="14" src="" alt="Trench Terracotta con Cintura" class="w-20 h-28 object-cover shrink-0 bg-white">
-                    <div class="space-y-1.5">
-                        <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
-                        <h3 class="font-maison text-xl text-zinc-900">Trench Terracotta con Cintura</h3>
-                        <p class="text-[11px] text-zinc-500 font-light">Doppiopetto color terracotta con profili a contrasto.</p>
-                        <p class="text-xs font-medium text-lv-plum pt-1">Prezzo su richiesta</p>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -916,7 +918,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-lv-hairline">
                 <div>
                     <span class="text-[10px] uppercase tracking-[0.3em] text-lv-fuchsia font-semibold block mb-2">
-                        E-Boutique Ufficiale • Spedizione o Ritiro in Negozio
+                        Il Catalogo
                     </span>
                     <h2 id="catalog-title" class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900">
                         Tutte le Creazioni
@@ -964,7 +966,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
             </div>
 
             <!-- Griglia Prodotti 4 Colonne Minimalista -->
-            <div id="products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-10 sm:gap-x-7 sm:gap-y-14 pt-2">
+            <div id="products-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-10 sm:gap-x-8 sm:gap-y-16 pt-2">
                 <!-- Popolata dinamicamente via JS -->
             </div>
 
@@ -1023,7 +1025,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                         <p class="text-xs text-zinc-600 font-light italic leading-relaxed">
                             "Cortesia rara e selezione ricercatissima. Ho trovato un estratto di profumo introvabile altrove e un abito meraviglioso, confezionato con una cura d'altri tempi."
                         </p>
-                        <p class="text-[10px] uppercase tracking-wider text-zinc-400">— Federica R., Cliente Abituale • Via Roma 22, Ramacca (CT)</p>
+                        <p class="text-[10px] uppercase tracking-wider text-zinc-400">— Federica R., Cliente Abituale</p>
                     </div>
 
                     <div class="pt-4 flex flex-col sm:flex-row gap-3.5">
@@ -1088,7 +1090,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                     <ul class="space-y-3 text-xs font-light text-zinc-700">
                         <li><a href="#negozio-ramacca" class="hover:text-lv-fuchsia transition">Contattaci</a></li>
                         <li><button onclick="openBagDrawer()" class="hover:text-lv-fuchsia transition">Spedizioni &amp; Consegne</button></li>
-                        <li><a href="#negozio-ramacca" class="hover:text-lv-fuchsia transition">Ritiro in negozio (Via Roma 22, Ramacca)</a></li>
+                        <li><a href="#negozio-ramacca" class="hover:text-lv-fuchsia transition">Il Negozio</a></li>
                         <li><span class="text-zinc-500">Pagamenti Rateali Klarna &amp; Scalapay</span></li>
                     </ul>
                 </div>
@@ -1154,7 +1156,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                 </div>
 
                 <span class="text-[11px] text-zinc-400 font-light">
-                    © 2026 Profumeria Capricci — Via Roma 22, Ramacca (CT)
+                    © 2026 Profumeria Capricci
                 </span>
             </div>
         </div>
@@ -1209,7 +1211,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                         </button>
 
                         <a href="#negozio-ramacca" onclick="closeMenuDrawer()" class="w-full flex items-center justify-between text-left py-2 group">
-                            <span class="font-maison text-2xl text-lv-plum group-hover:translate-x-1.5 transition-transform">Il Negozio di Ramacca (CT)</span>
+                            <span class="font-maison text-2xl text-lv-plum group-hover:translate-x-1.5 transition-transform">Il Negozio</span>
                             <i data-lucide="map-pin" class="w-4 h-4 text-lv-fuchsia"></i>
                         </a>
                     </div>
@@ -1230,7 +1232,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
         <div class="p-7 sm:px-10 bg-lv-stone border-t border-lv-hairline text-xs text-zinc-600 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
                 <p class="uppercase tracking-[0.16em] text-[10px] text-zinc-400">Negozio Fisico</p>
-                <p class="font-medium text-zinc-900">Via Roma, 22 — Ramacca (CT)</p>
+                <p class="font-medium text-zinc-900">Profumeria Capricci</p>
             </div>
             <p class="font-light text-lv-fuchsia">Consegna espressa o ritiro gratuito in negozio</p>
         </div>
@@ -1320,7 +1322,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                     <button type="button" data-delivery="neg" class="delivery-choice p-2.5 border border-zinc-300 bg-transparent text-left hover:border-lv-plum transition flex items-center justify-between">
                         <div>
                             <span class="block text-[11px] font-medium text-zinc-800">Ritiro Gratuito in negozio</span>
-                            <span class="block text-[10px] text-lv-fuchsia font-normal">Via Roma 22, Ramacca (CT) • Pronto in 1 ora</span>
+                            <span class="block text-[10px] text-lv-fuchsia font-normal">Pronto in 1 ora</span>
                         </div>
                         <span class="text-[11px] font-medium text-lv-plum">Gratis</span>
                     </button>
@@ -1385,7 +1387,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
     <div id="maison-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
         <div class="bg-white max-w-md w-full p-8 sm:p-10 text-center border border-lv-hairline shadow-2xl space-y-5">
             <span class="text-[10px] uppercase tracking-[0.28em] text-lv-fuchsia font-semibold block">
-                Profumeria Capricci • Via Roma 22, Ramacca
+                Profumeria Capricci
             </span>
             <h3 id="maison-modal-title" class="font-maison text-3xl font-normal text-zinc-900">
                 Ordine Confermato
@@ -2095,10 +2097,10 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
             closeProductDrawer();
             document.getElementById('maison-modal-title').textContent = 'Disponibile in Negozio';
             document.getElementById('maison-modal-text').textContent = 
-                `La creazione selezionata è attualmente disponibile presso il nostro Negozio in Via Roma 22, Ramacca (CT). Puoi ritirarla gratuitamente o prenotare una prova riservata.`;
+                `La creazione selezionata è attualmente disponibile presso il nostro Negozio. Puoi ritirarla gratuitamente o prenotare una prova riservata.`;
             document.getElementById('maison-modal-box').innerHTML = `
                 <p><strong>Creazione:</strong> ${product.name} (${activeOptionInDrawer})</p>
-                <p><strong>Negozio:</strong> Profumeria Capricci — Via Roma, 22, Ramacca (CT)</p>
+                <p><strong>Negozio:</strong> Profumeria Capricci</p>
                 <p><strong>Stato:</strong> Disponibilità immediata in negozio</p>
             `;
 
@@ -2324,15 +2326,17 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
             const total = subtotal + shipping;
 
             const deliveryLabel = deliveryMode === 'neg'
-                ? 'Ritiro Gratuito in Negozio — Via Roma 22, Ramacca (CT)'
+                ? 'Ritiro Gratuito in Negozio'
                 : (deliveryMode === 'catania' ? 'Consegna in Giornata — Ramacca & Catania' : 'Corriere Espresso Italia');
 
             const customerGreeting = currentUser ? `Grazie ${currentUser.firstName}, il` : 'Il';
 
+            const waLines = bag.map(i => '- ' + i.qty + ' x ' + i.name + (i.option ? ' (' + i.option + ')' : '')).join('\n');
+            window.open('https://wa.me/393208604264?text=' + encodeURIComponent('Buongiorno Profumeria Capricci, vorrei ordinare:\n' + waLines + '\nConsegna: ' + deliveryLabel + '\nPagamento: ' + paymentMethod + '\nTotale: ' + formatEuro(total)), '_blank', 'noopener');
             closeBagDrawer();
-            document.getElementById('maison-modal-title').textContent = 'Ordine Confermato';
+            document.getElementById('maison-modal-title').textContent = 'Ordine pronto su WhatsApp';
             document.getElementById('maison-modal-text').textContent =
-                `${customerGreeting} tuo ordine presso Profumeria Capricci è stato registrato con successo.`;
+                `Si è aperto WhatsApp con il riepilogo del tuo ordine: premi Invia per completarlo. Il negozio ti confermerà disponibilità e pagamento.`;
             document.getElementById('maison-modal-box').innerHTML = `
                 <p><strong>Consegna:</strong> ${deliveryLabel}</p>
                 <p><strong>Pagamento:</strong> ${paymentMethod}</p>
@@ -2414,7 +2418,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                             </div>
                             <div class="flex items-center gap-2.5">
                                 <span class="w-1.5 h-1.5 rounded-full bg-lv-fuchsia"></span>
-                                <span>Ritiro rapido riservato in negozio in Via Roma 22 a Ramacca</span>
+                                <span>Ritiro rapido riservato in negozio</span>
                             </div>
                         </div>
 
@@ -2492,7 +2496,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
 
                             <div>
                                 <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Città e Indirizzo di Consegna</label>
-                                <input type="text" id="reg-address" placeholder="Es. Via Roma 22, Ramacca (CT)" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                                <input type="text" id="reg-address" placeholder="Via, numero civico, città" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
                             </div>
 
                             <div>
@@ -2693,15 +2697,16 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
                     const clientPhone = document.getElementById('contact-phone').value.trim();
                     const clientMsg = document.getElementById('contact-msg').value.trim();
 
-                    document.getElementById('maison-modal-title').textContent = 'Richiesta Inviata';
+                    document.getElementById('maison-modal-title').textContent = 'Quasi fatto!';
                     document.getElementById('maison-modal-text').textContent =
-                        `Grazie ${clientName}, il nostro Personal Shopper del Negozio in Via Roma 22, Ramacca (CT) ti ricontatterà a breve.`;
+                        `Grazie ${clientName}! Si è aperto WhatsApp con il tuo messaggio: premi Invia per completare la richiesta. Il negozio ti risponderà a breve.`;
                     document.getElementById('maison-modal-box').innerHTML = `
                         <p><strong>Cliente:</strong> ${clientName}</p>
                         <p><strong>Recapito:</strong> ${clientPhone}</p>
                         <p><strong>Messaggio:</strong> ${clientMsg}</p>
                     `;
 
+                    window.open('https://wa.me/393208604264?text=' + encodeURIComponent('Buongiorno Profumeria Capricci, sono ' + clientName + ' (tel. ' + clientPhone + '). ' + clientMsg), '_blank', 'noopener');
                     contactForm.reset();
                     const modal = document.getElementById('maison-modal');
                     modal.classList.remove('hidden');
@@ -2978,7 +2983,7 @@ const CX_IMG = ["data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYF
   const sec = document.createElement('section');
   sec.className = 'wow-words';
   sec.setAttribute('aria-label', phrase);
-  sec.innerHTML = '<div class="wow-words-in"><div class="wow-words-eyebrow">Profumeria Capricci · Ramacca</div><p class="wow-words-text" aria-hidden="true"></p><div class="wow-words-hint">Scorri</div></div>';
+  sec.innerHTML = '<div class="wow-words-in"><p class="wow-words-text" aria-hidden="true"></p><div class="wow-words-hint">Scorri</div></div>';
 
   const p = sec.querySelector('.wow-words-text');
   phrase.split(' ').forEach(w => {
